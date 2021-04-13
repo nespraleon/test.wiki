@@ -1,6 +1,5 @@
 `
 
---
 <!DOCTYPE html>
 <html>
 <head>
@@ -11,7 +10,7 @@ table, th, td {
 }
 th, td {
   padding: 5px;
-  text-align: left;
+  text-align: center;
 }
 </style>
 </head>
