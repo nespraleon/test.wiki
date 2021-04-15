@@ -120,22 +120,14 @@ UK
 
 
 
-Starting dates
 
-We are happy to accommodate you starting your study with us at any time, however it would suit us better if you could start at the beginning of a semester; the start dates for each one are as follows:
-
-First semester: 9 September 2016
-Second semester: 15 January 2017
-Third semester: 2 May 2017
 
 Please let me know if this is ok, and if so which start date you would prefer.
 
 You can find more information about important university dates on our website.
 
 
-Subjects of study
 
-At the Awesome Science Faculty, we have a pretty open-minded research facility — as long as the subjects fall somewhere in the realm of science and technology. You seem like an intelligent, dedicated researcher, and just the kind of person we'd like to have on our team. Saying that, of the ideas you submitted we were most intrigued by are as follows, in order of priority:
 
 Turning H2O into wine, and the health benefits of Resveratrol (C14H12O3.)
 Measuring the effect on performance of funk bassplayers at temperatures exceeding 30°C (86°F), when the audience size exponentially increases (effect of 3 × 103 increasing to 3 × 104.)
