@@ -119,11 +119,6 @@ Dover, CT9 XXX
 UK
 
 
-Re: Eileen Dover university application
-
-Dear Eileen,
-
-Thank you for your recent application to join us at the University of Awesome's science faculty to study as part of your PhD next year. I will answer your questions one by one, in the following sections.
 
 Starting dates
 
