@@ -83,10 +83,11 @@ At the Awesome Science Faculty, we have a pretty open-minded research facility �
 </p>
 <ol>
     <li>Turning H2O into wine, and the health benefits of Resveratrol (C14H12O3.)</li>
+<li>Measuring the effect on performance of funk bassplayers at temperatures exceeding 30°C (86°F), when the audience size exponentially increases (effect of 3 × 103 increasing to 3 × 104.)</li>
+<li>HTML and CSS constructs for representing musical scores.</li>
 </ol>
 
-Measuring the effect on performance of funk bassplayers at temperatures exceeding 30°C (86°F), when the audience size exponentially increases (effect of 3 × 103 increasing to 3 × 104.)
-HTML and CSS constructs for representing musical scores.
+
 
 So please can you provide more information on each of these subjects, including how long you'd expect the research to take, required staff and other resources, and anything else you think we'd need to know? Thanks.
 
